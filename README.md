@@ -1,20 +1,15 @@
-<!--
-Replace everything in [BRACKETS] before publishing.
-GitHub shows this file on your profile only if it lives in a PUBLIC repo named exactly like your GitHub username.
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:4a90e2,100:357abd&height=300&section=header&text=YOUR%20NAME&fontSize=70&fontColor=fff&animation=twinkling&fontAlign=50&stroke=000000&strokeWidth=2&desc=◉%20DATA%20ANALYST%20◉%20BUSINESS%20INTELLIGENCE%20◉%20DATA%20MODELING%20◉&descSize=18&descAlign=50&descAlignY=75" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:4a90e2,100:357abd&height=300&section=header&text=SUMIT%20MADHAV&fontSize=70&fontColor=fff&animation=twinkling&fontAlign=50&stroke=000000&strokeWidth=2&desc=◉%20DATA%20ANALYST%20◉%20BUSINESS%20INTELLIGENCE%20◉%20DATA%20MODELING%20◉&descSize=18&descAlign=50&descAlignY=75" />
 
 <br/>
 
 ```bash
-┌─[you@data-insights-lab]─[~/analytics]
+┌─[sumit@data-insights-lab]─[~/analytics]
 └──╼ $ whoami
 Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
 
-┌─[you@data-insights-lab]─[~/background]
+┌─[sumit@data-insights-lab]─[~/background]
 └──╼ $ ls -la
 drwxr-xr-x  6+ years working with data and enterprise systems
 drwxr-xr-x  4 domains: healthcare, finance, retail, airline
@@ -22,7 +17,7 @@ drwxr-xr-x  4 domains: healthcare, finance, retail, airline
 -rw-r--r--  Research: business impact of third-party breaches in Healthcare IoT
 -rw-r--r--  Data modeling, ETL mapping, dashboards, requirements gathering
 
-┌─[you@data-insights-lab]─[~/current-mission]
+┌─[sumit@data-insights-lab]─[~/current-mission]
 └──╼ $ cat vision.txt
 Turning complex data into clear insights that support business decisions 📊
 ```
@@ -32,10 +27,10 @@ Turning complex data into clear insights that support business decisions 📊
 <table align="center">
 <tr>
 <td align="center" width="200px">
-<img src="https://img.shields.io/badge/📧_[your_email]-4ECDC4?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=1ABC9C"/>
+<img src="https://img.shields.io/badge/📧_sumit11bhaga@gmail.com-4ECDC4?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=1ABC9C"/>
 </td>
 <td align="center" width="200px">
-<img src="https://img.shields.io/badge/📍_[City,_State]-F39C12?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=E67E22"/>
+<img src="https://img.shields.io/badge/📍_Mumbai,_India-F39C12?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=E67E22"/>
 </td>
 </tr>
 </table>
@@ -44,11 +39,8 @@ Turning complex data into clear insights that support business decisions 📊
 <a href="[YOUR_LINKEDIN_URL]">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5&color=004182" />
 </a>&nbsp;&nbsp;
-<a href="[YOUR_TABLEAU_PUBLIC_URL]">
-<img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white&labelColor=E97627&color=CC5500" />
-</a>&nbsp;&nbsp;
-<a href="[YOUR_PORTFOLIO_URL]">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white&labelColor=FF5722&color=E64A19" />
+<a href="https://github.com/sumitmadhav">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=333333" />
 </a>
 </p>
 
@@ -321,7 +313,7 @@ My doctoral work sharpened my skills in quantitative analysis and risk assessmen
 **Doctorate in Business Administration**  
 _Sep 2024_
 
-Research: third-party breach impact in Healthcare IoT. Supported DBA students with research methods and data analysis ([ROLE TITLE AND DATES]).
+Research: third-party breach impact in Healthcare IoT. Supported DBA students with research methods and data analysis.
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -349,11 +341,48 @@ _India • May 2013_
 
 </div>
 
-<!-- Add your real projects here. Example format: -->
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-- **[Project name]**: [one line on the business question, the data, and the tools, e.g. Power BI] ([link](https://github.com/[username]/[repo]))
-- **[Project name]**: [one line] ([link](https://github.com/[username]/[repo]))
-- **[Project name]**: [one line] ([link](https://github.com/[username]/[repo]))
+### 📈 **[BANKING DATA INSIGHTS IN POWER BI](https://github.com/sumitmadhav/financial-insights-in-banking-data-using-powerbi)**
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+
+Power BI report that turns banking data into financial insights and dashboards.
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ **[FINANCES DATABASE](https://github.com/sumitmadhav/finances-database)**
+
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white"/>
+
+Database design project for financial data, built with SQL.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 **[CUSTOMER SEGMENTATION ANALYTICS](https://github.com/sumitmadhav/data-analytics-customer-segmentation)**
+
+<img src="https://img.shields.io/badge/Data_Analytics-4a90e2?style=flat-square&logoColor=white"/>
+
+Customer segmentation analysis that groups customers to support business decisions.
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 **[ADVANCED EXCEL PORTFOLIO](https://github.com/sumitmadhav/excel-portfolio-project)**
+
+<img src="https://img.shields.io/badge/Excel_%2B_VBA-217346?style=flat-square&logo=microsoft-excel&logoColor=white"/>
+
+About 35 topic folders (Fortune 500, World Population, Citi Bike and more) using pivot tables, Power Query, Power Pivot, lookup formulas, dynamic arrays, and VBA macros.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
