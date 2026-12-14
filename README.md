@@ -1,78 +1,62 @@
 <!--
-████████╗██╗  ██╗███████╗    ██████╗  █████╗ ████████╗ █████╗     ███╗   ███╗ █████╗ ███████╗████████╗███████╗██████╗ 
-╚══██╔══╝██║  ██║██╔════╝    ██╔══██╗██╔══██╗╚══██╔══╝██╔══██╗    ████╗ ████║██╔══██╗██╔════╝╚══██╔══╝██╔════╝██╔══██╗
-   ██║   ███████║█████╗      ██║  ██║███████║   ██║   ███████║    ██╔████╔██║███████║███████╗   ██║   █████╗  ██████╔╝
-   ██║   ██╔══██║██╔══╝      ██║  ██║██╔══██║   ██║   ██╔══██║    ██║╚██╔╝██║██╔══██║╚════██║   ██║   ██╔══╝  ██╔══██╗
-   ██║   ██║  ██║███████╗    ██████╔╝██║  ██║   ██║   ██║  ██║    ██║ ╚═╝ ██║██║  ██║███████║   ██║   ███████╗██║  ██║
-   ╚═╝   ╚═╝  ╚═╝╚══════╝    ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
-                                      T R A N S F O R M I N G   D A T A   I N T O   I N S I G H T S
+Replace everything in [BRACKETS] before publishing.
+GitHub shows this file on your profile only if it lives in a PUBLIC repo named exactly like your GitHub username.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:4a90e2,100:357abd&height=300&section=header&text=SUMIT%20MADHAV&fontSize=70&fontColor=fff&animation=twinkling&fontAlign=50&stroke=000000&strokeWidth=2&desc=◉%20DATA%20ANALYST%20◉%20BUSINESS%20INTELLIGENCE%20◉%20FINANCIAL%20ANALYST%20◉&descSize=18&descAlign=50&descAlignY=75" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:4a90e2,100:357abd&height=300&section=header&text=YOUR%20NAME&fontSize=70&fontColor=fff&animation=twinkling&fontAlign=50&stroke=000000&strokeWidth=2&desc=◉%20DATA%20ANALYST%20◉%20BUSINESS%20INTELLIGENCE%20◉%20DATA%20MODELING%20◉&descSize=18&descAlign=50&descAlignY=75" />
 
 <br/>
 
-<!-- Animated Data Terminal -->
-
 ```bash
-┌─[sumit@data-insights-lab]─[~/analytics/financial-systems]
+┌─[you@data-insights-lab]─[~/analytics]
 └──╼ $ whoami
-Data Analyst | 8+ Years | Business Intelligence Expert | Financial Services Specialist
+Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
 
-┌─[sumit@data-insights-lab]─[~/achievements]
+┌─[you@data-insights-lab]─[~/background]
 └──╼ $ ls -la
-total 12000000
-drwxr-xr-x  8 years of data-driven excellence
-drwxr-xr-x  12M+ daily transactions processed
-drwxr-xr-x  40% performance improvements delivered
--rw-r--r--  90% reduction in manual reporting achieved
--rw-r--r--  18% forecast accuracy improvement
--rw-r--r--  35% data processing time saved
--rw-r--r--  12% increase in cross-sell success rates
+drwxr-xr-x  6+ years working with data and enterprise systems
+drwxr-xr-x  4 domains: healthcare, finance, retail, airline
+-rw-r--r--  Doctorate in Business Administration (DBA)
+-rw-r--r--  Research: business impact of third-party breaches in Healthcare IoT
+-rw-r--r--  Data modeling, ETL mapping, dashboards, requirements gathering
 
-┌─[sumit@data-insights-lab]─[~/current-mission]
+┌─[you@data-insights-lab]─[~/current-mission]
 └──╼ $ cat vision.txt
-Transforming complex financial data into strategic insights that drive business growth 📊
+Turning complex data into clear insights that support business decisions 📊
 ```
 
 <br/>
 
-<!-- Elite Contact Matrix -->
 <table align="center">
 <tr>
 <td align="center" width="200px">
-<img src="https://img.shields.io/badge/📱_+1_(813)_797--9411-FF6B6B?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=E74C3C"/>
+<img src="https://img.shields.io/badge/📧_[your_email]-4ECDC4?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=1ABC9C"/>
 </td>
 <td align="center" width="200px">
-<img src="https://img.shields.io/badge/📧_madhavsumit369@gmail.com-4ECDC4?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=1ABC9C"/>
-</td>
-<td align="center" width="200px">
-<img src="https://img.shields.io/badge/📍_Dallas,_TX-F39C12?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=E67E22"/>
+<img src="https://img.shields.io/badge/📍_[City,_State]-F39C12?style=for-the-badge&logoColor=white&labelColor=2C3E50&color=E67E22"/>
 </td>
 </tr>
 </table>
 
-<!-- Professional Network -->
 <p align="center">
-<a href="https://linkedin.com/in/sumit-madhav-0b728b384">
+<a href="[YOUR_LINKEDIN_URL]">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5&color=004182" />
 </a>&nbsp;&nbsp;
-<a href="#">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white&labelColor=FF5722&color=E64A19" />
-</a>&nbsp;&nbsp;
-<a href="#">
+<a href="[YOUR_TABLEAU_PUBLIC_URL]">
 <img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white&labelColor=E97627&color=CC5500" />
+</a>&nbsp;&nbsp;
+<a href="[YOUR_PORTFOLIO_URL]">
+<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white&labelColor=FF5722&color=E64A19" />
 </a>
 </p>
 
 </div>
 
-<!-- Elite About Section -->
 <div align="center">
 
-## 🎯 **DATA ANALYTICS MASTERY**
+## 🎯 **ABOUT ME**
 
 </div>
 
@@ -83,112 +67,54 @@ Transforming complex financial data into strategic insights that drive business 
 ### 📊 **ANALYTICS EXPERTISE**
 
 ```python
-class DataAnalyst implements DataDrivenLeader {
-  private expertise: AnalyticsStack = {
-    analytics: ["Statistical Modeling", "A/B Testing", "Forecasting", "KPI Design"],
-    programming: ["SQL", "Python", "R", "DAX"],
-    visualization: ["Tableau", "Power BI", "Excel Advanced"],
-    domains: ["Financial Services", "Healthcare", "Risk Management"],
-    leadership: ["Cross-functional Collaboration", "Stakeholder Management"]
-  };
+class DataAnalyst:
+    expertise = {
+        "query":         ["SQL", "PL/SQL", "Oracle", "MS SQL Server", "DB2"],
+        "visualization": ["Tableau", "Power BI", "Excel", "Splunk"],
+        "modeling":      ["Erwin", "Conceptual / Logical / Physical models"],
+        "pipelines":     ["ETL mapping", "Kafka", "Spark", "Airflow"],
+        "domains":       ["Healthcare", "Finance", "Retail", "Airline"],
+        "research":      ["Risk assessment", "Statistical analysis (DBA)"],
+    }
 
-  public transformData(): BusinessValue {
-    return this.rawData
-      .clean()
-      .analyze()
-      .visualize()
-      .storytell()
-      .actionableInsights();
-  }
-
-  get currentImpact(): string {
-    return "Processing 12M+ daily transactions, driving strategic decisions at JPMorgan Chase";
-  }
-}
+    def transform_data(self):
+        return (self.raw_data
+                .clean()
+                .model()
+                .validate()
+                .visualize()
+                .explain_to_stakeholders())
 ```
 
 </td>
 <td width="50%" valign="top">
 
-### 💰 **FINANCIAL SERVICES IMPACT**
+### 🔬 **DOCTORAL RESEARCH**
 
 ```sql
-SELECT 
-    achievement_type,
-    quantified_impact,
-    business_value
-FROM career_highlights 
-WHERE years_experience >= 8
-ORDER BY impact_magnitude DESC;
+SELECT topic, field, focus
+FROM   research
+WHERE  degree = 'DBA';
 
 /*
-Results:
-┌─────────────────────┬─────────────────────┬─────────────────────────┐
-│ achievement_type    │ quantified_impact   │ business_value          │
-├─────────────────────┼─────────────────────┼─────────────────────────┤
-│ Transaction Volume  │ 12M+ daily          │ End-of-day reporting    │
-│ Automation          │ 90% manual reduce   │ Trading manager access  │
-│ Performance Boost   │ 40% runtime improve │ SQL optimization        │
-│ Forecast Accuracy   │ 18% improvement     │ Default rate prediction │
-│ Process Enhancement │ 35% time reduction  │ Data pipeline efficiency│
-│ Cross-sell Success  │ 12% increase        │ Revenue optimization    │
-└─────────────────────┴─────────────────────┴─────────────────────────┘
+┌─────────────────────────────────────────────────────┐
+│ topic  : Business impact of third-party breaches    │
+│ field  : Healthcare IoT                             │
+│ focus  : Data-driven analysis and risk assessment   │
+│ school : Westcliff University (Sep 2024)            │
+└─────────────────────────────────────────────────────┘
 */
 ```
 
-</td>
-</tr>
-</table>
-
-<!-- Elite Custom Analytics -->
-<div align="center">
-
-## 📈 **CAREER IMPACT DASHBOARD**
-
-<table align="center" style="border: none;">
-<tr>
-<td align="center" style="border: none;">
-
-### 💼 **PROFESSIONAL METRICS**
-
-<table>
-<tr><td>📅</td><td><b>Experience</b></td><td><img src="https://img.shields.io/badge/8+_Years-00D4AA?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>🏢</td><td><b>Top Employers</b></td><td><img src="https://img.shields.io/badge/JPMorgan_Chase-FFD700?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>📊</td><td><b>Daily Transactions</b></td><td><img src="https://img.shields.io/badge/12M+-FF6B6B?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>⚡</td><td><b>Performance Gains</b></td><td><img src="https://img.shields.io/badge/40%25+-4ECDC4?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>🎯</td><td><b>Forecast Accuracy</b></td><td><img src="https://img.shields.io/badge/18%25_Improved-A8E6CF?style=for-the-badge&labelColor=0D1117"/></td></tr>
-</table>
-
-</td>
-<td align="center" style="border: none;">
-
-### 🛠️ **TECHNICAL MASTERY**
-
-<table>
-<tr><td>🗃️</td><td><b>SQL</b></td><td><img src="https://img.shields.io/badge/Expert-336791?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>🐍</td><td><b>Python</b></td><td><img src="https://img.shields.io/badge/Advanced-3776AB?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>📊</td><td><b>Tableau</b></td><td><img src="https://img.shields.io/badge/Expert-E97627?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>📈</td><td><b>Power BI</b></td><td><img src="https://img.shields.io/badge/Advanced-F2C811?style=for-the-badge&labelColor=0D1117"/></td></tr>
-<tr><td>📉</td><td><b>Statistical Modeling</b></td><td><img src="https://img.shields.io/badge/Expert-9B59B6?style=for-the-badge&labelColor=0D1117"/></td></tr>
-</table>
+My doctoral work sharpened my skills in quantitative analysis and risk assessment, and I bring that rigor to business data problems.
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-**🏆 CAREER HIGHLIGHTS:**
-<img src="https://img.shields.io/badge/🏦_Fortune_500_Experience-success?style=for-the-badge&labelColor=2C3E50"/>
-<img src="https://img.shields.io/badge/🎓_Masters_Degree-blue?style=for-the-badge&labelColor=2C3E50"/>
-<img src="https://img.shields.io/badge/💡_8+_Years_Innovation-purple?style=for-the-badge&labelColor=2C3E50"/>
-
-</div>
-
-<!-- Elite Experience Section -->
 <div align="center">
 
-## 💼 **FINANCIAL SERVICES EXCELLENCE JOURNEY**
+## 💼 **EXPERIENCE JOURNEY**
 
 </div>
 
@@ -196,52 +122,26 @@ Results:
 <tr>
 <td width="50%" valign="top">
 
-### 🏦 **DATA ANALYST - JPMORGAN CHASE & CO.**
+### 🏥 **SOFTWARE ENGINEER - MEMORIAL SLOAN KETTERING**
 
-**`Fortune 10 Financial Giant • Dallas, TX • Apr 2024 – Present`**
+**`Consultadd Inc • New York, NY • Feb 2022 – May 2023`**
 
-<img src="https://img.shields.io/badge/🚀_High_Volume_Processing-FF6B6B?style=flat-square&labelColor=2C3E50"/>
-
-- **Transaction Pipeline**: Automated processing of **12M+ daily transactions**
-- **Reporting Revolution**: **90% reduction** in manual Excel dependency
-- **SQL Optimization**: **40% runtime improvement** through advanced tuning
-
-<img src="https://img.shields.io/badge/📊_Advanced_Analytics-4ECDC4?style=flat-square&labelColor=2C3E50"/>
-
-- **Risk Intelligence**: Tableau dashboards for real-time exposure monitoring
-- **Compliance Excellence**: Early detection of **3-5 violations per quarter**
-- **Portfolio Analytics**: Multi-product correlation analysis for risk management
-
-<img src="https://img.shields.io/badge/🎯_Process_Innovation-F39C12?style=flat-square&labelColor=2C3E50"/>
-
-- **Documentation Excellence**: Comprehensive governance protocols in Confluence
-- **Knowledge Transfer**: Reduced analyst onboarding time significantly
-- **Audit Readiness**: Maintained complete data lineage and transformation logic
+- **Data Delivery**: Built REST APIs that moved healthcare application data between systems
+- **Cloud Storage**: Stored and served data on AWS (S3, Lambda, EC2)
+- **Data Security**: Protected sensitive healthcare data with IAM roles and permissions
+- **UI**: React.js interfaces that presented data to end users
 
 </td>
 <td width="50%" valign="top">
 
-### 🏢 **DATA ANALYST - PNC FINANCIAL SERVICES**
+### 🏦 **SOFTWARE ENGINEER - CAPITAL ONE**
 
-**`Top 10 US Bank • Pittsburgh, PA • Feb 2022 – Mar 2023`**
+**`Consultadd Inc • Plano, TX • Jan 2020 – Oct 2021`**
 
-<img src="https://img.shields.io/badge/🔄_Data_Integration-E74C3C?style=flat-square&labelColor=2C3E50"/>
-
-- **System Consolidation**: Unified 7 internal systems with Python + PostgreSQL
-- **Efficiency Gains**: **30% faster reconciliation** for credit risk reports
-- **Process Automation**: **25+ hours monthly** saved through pipeline automation
-
-<img src="https://img.shields.io/badge/🤖_Predictive_Modeling-1ABC9C?style=flat-square&labelColor=2C3E50"/>
-
-- **Forecasting Excellence**: ARIMA + Prophet models with **18% accuracy boost**
-- **Default Prediction**: Enhanced capital planning through advanced analytics
-- **Real-time Monitoring**: Power BI dashboards reducing loan processing by **2.4 days**
-
-<img src="https://img.shields.io/badge/📈_A/B_Testing_Master-E67E22?style=flat-square&labelColor=2C3E50"/>
-
-- **Customer Segmentation**: **12% increase** in cross-sell success rates
-- **Statistical Rigor**: Hypothesis testing for product bundling strategies
-- **KPI Standardization**: Improved stakeholder trust through consistent metrics
+- **Monitoring**: Real-time Splunk queries, dashboards, and PagerDuty alerts
+- **Pipelines**: Kafka-to-Oracle/NoSQL pipeline converting JSON to pipe-delimited data
+- **Streaming**: RabbitMQ-to-Kafka streams between microservices
+- **Automation**: CI/CD pipelines that loaded JSON files to S3
 
 </td>
 </tr>
@@ -251,135 +151,61 @@ Results:
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 **DATA ANALYST - HUMANA**
+### 🏭 **SOFTWARE ENGINEER - CATERPILLAR**
 
-**`Healthcare Giant • Louisville, KY • Apr 2019 – Jun 2021`**
+**`Consultadd Inc • Peoria, IL • Apr 2019 – Nov 2019`**
 
-<img src="https://img.shields.io/badge/🏥_Healthcare_Analytics-9B59B6?style=flat-square&labelColor=2C3E50"/>
-
-- **Data Integration**: Unified EHR systems for risk stratification models
-- **Preprocessing Efficiency**: **35% time reduction** in data readiness
-- **Predictive Healthcare**: Logistic regression for 30-day readmission prediction
-
-<img src="https://img.shields.io/badge/📊_Clinical_Intelligence-2ECC71?style=flat-square&labelColor=2C3E50"/>
-
-- **Risk Identification**: **9% improvement** in high-risk member detection
-- **Plan Optimization**: Tableau dashboards for utilization tracking
-- **HIPAA Compliance**: Advanced de-identification techniques implemented
+- **Databases**: Oracle, SQL Server, PL/SQL, DB2, Cassandra, MongoDB, HBase
+- **Big Data**: Hadoop, Hive, Spark, Presto, Kafka, Airflow pipelines and analytics
+- **APIs**: REST endpoints for database operations in Identity microservices
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 **DATA ANALYST - TENET HEALTHCARE**
+### 💳 **SOFTWARE ENGINEER - EARLY WARNING SERVICES**
 
-**`Hospital Network • Dallas, TX • Feb 2016 – Dec 2018`**
+**`Consultadd Inc • Scottsdale, AZ • Sep 2018 – Feb 2019`**
 
-<img src="https://img.shields.io/badge/🔍_Operations_Analytics-34495E?style=flat-square&labelColor=2C3E50"/>
-
-- **Multi-facility Analysis**: 60+ hospital discharge pattern optimization
-- **Process Improvement**: **12% reduction** in care transition delays
-- **ETL Excellence**: Cut data refresh from **8 hours to under 2 hours**
-
-<img src="https://img.shields.io/badge/💰_Revenue_Optimization-F39C12?style=flat-square&labelColor=2C3E50"/>
-
-- **Billing Intelligence**: **11% reduction** in claim rejection rates
-- **Quality Assurance**: Comprehensive data validation for billing systems
-- **Cost Management**: VBA solutions reducing overtime expenses
+- **Batch Data**: Spring Batch and Spring Boot jobs to retrieve and update data
+- **NoSQL + Streaming**: Cassandra, MongoDB, Spark, and Kafka
+- **Services**: REST services exchanging JSON between browsers and back ends
 
 </td>
 </tr>
 </table>
-
-<!-- Elite Projects Showcase -->
-<div align="center">
-
-## 🔥 **SIGNATURE ANALYTICS PROJECTS**
-
-</div>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
+### 👟 **SYSTEM ANALYST - REDWING SHOES**
 
-### 🏦 **JPMORGAN TRANSACTION INTELLIGENCE**
+**`Consultadd Inc • Redwing, MN • Feb 2018 – Jul 2018`**
 
-**Real-time Financial Data Processing Engine**
-
-<img src="https://img.shields.io/badge/Scale-12M+_Daily_Transactions-FF6B6B?style=for-the-badge&labelColor=2C3E50"/>
-
-</div>
-
-**🛠️ TECHNOLOGY ECOSYSTEM**
-
-```yaml
-Data Pipeline: SQL • Python • Automated ETL
-Visualization: Tableau • Interactive Dashboards
-Analytics: Statistical Correlation • Risk Modeling
-Infrastructure: PostgreSQL • Data Warehousing
-Governance: Confluence • Audit Documentation
-```
-
-**📊 QUANTIFIED BUSINESS IMPACT**
-
-- ⚡ **90% reduction** in manual Excel reporting
-- 🚀 **40% performance** improvement in SQL operations
-- 🎯 **3-5 violations** detected quarterly (previously missed)
-- 📈 **Sub-second** dashboard response times
-- 🔄 **100% automation** of daily reconciliation processes
-
-**🎯 INNOVATION HIGHLIGHTS**
-
-- Real-time intraday exposure monitoring system
-- Automated anomaly detection for compliance
-- Advanced indexing and query optimization techniques
+- **Data Mapping**: SQL and DB2 mapping templates between systems
+- **Ad Hoc Analysis**: Queries to answer business questions and resolve data issues
+- **Requirements**: Led stakeholder sessions and maintained traceability
+- **Testing**: Supported UAT and built test plans with QA
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
+### ✈️ **DATA MODELER - DELTA AIRLINES**
 
-### 🔮 **PNC PREDICTIVE FORECASTING**
+**`Nic Infotek • Atlanta, GA • Feb 2016 – Jul 2017`**
 
-**Advanced Default Risk Prediction System**
-
-<img src="https://img.shields.io/badge/Accuracy-18%25_Improvement-4ECDC4?style=for-the-badge&labelColor=2C3E50"/>
-
-</div>
-
-**🛠️ TECHNOLOGY STACK**
-
-```yaml
-Models: ARIMA • Prophet Time Series
-Languages: Python • R • SQL
-Integration: 7 Internal Systems Unified
-Visualization: Power BI • Interactive Reports
-Testing: A/B Testing Framework
-```
-
-**📊 MEASURABLE OUTCOMES**
-
-- 🎯 **18% forecast accuracy** improvement achieved
-- 📈 **12% cross-sell** success rate increase
-- ⏱️ **30% faster** reconciliation processes
-- 💰 **2.4 days reduction** in loan processing time
-- 🔄 **25+ hours monthly** automation savings
-
-**🎯 INNOVATION HIGHLIGHTS**
-
-- Multi-system data integration architecture
-- Statistical hypothesis testing for customer segmentation
-- Real-time loan approval cycle monitoring
+- **Data Models**: Conceptual, logical, and physical models in Erwin
+- **ETL Mapping**: Documented and validated data movement rules
+- **Warehouse Loads**: Initial and incremental load mappings for the enterprise data warehouse
+- **Reporting**: Matched reporting requirements to source data
 
 </td>
 </tr>
 </table>
 
-<!-- Elite Tech Stack -->
 <div align="center">
 
-## 🛠️ **PROFESSIONAL ANALYTICS ARSENAL**
+## 🛠️ **ANALYTICS ARSENAL**
 
 </div>
 
@@ -387,40 +213,38 @@ Testing: A/B Testing Framework
 <tr>
 <td width="33%" valign="top">
 
-### **📊 DATA ANALYSIS MASTERY**
+### **📊 QUERY & DATABASES**
 
 <p align="center">
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 </p>
 
 **CORE CAPABILITIES**
 
-- 🔍 **Statistical Analysis & Modeling**
-- 📈 **Time Series Forecasting**
-- 🧪 **A/B Testing & Hypothesis Testing**
-- 🎯 **KPI Design & Performance Metrics**
+- 🔍 **Complex queries and PL/SQL**
+- 🧩 **Data mapping and validation**
+- 🗄️ **Relational and NoSQL databases**
 
 </td>
 <td width="33%" valign="top">
 
-### **📈 VISUALIZATION EXCELLENCE**
+### **📈 VISUALIZATION**
 
 <p align="center">
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
-<img src="https://img.shields.io/badge/QlikView-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
 </p>
 
 **EXPERTISE AREAS**
 
-- 📊 **Interactive Dashboard Development**
-- 📖 **Data Storytelling & Reporting**
-- 🎨 **Executive-level Visualization**
-- 🔄 **Automated Reporting Systems**
+- 📊 **Interactive dashboards**
+- 🚨 **Monitoring and alerting**
+- 📖 **Reporting for business stakeholders**
 
 </td>
 <td width="33%" valign="top">
@@ -428,227 +252,115 @@ Testing: A/B Testing Framework
 ### **🏗️ DATA ENGINEERING**
 
 <p align="center">
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white"/>
 <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
 </p>
 
 **TECHNICAL STRENGTHS**
 
-- 🔄 **ETL Pipeline Design & Optimization**
-- ☁️ **Cloud Data Warehousing**
-- 🏭 **Data Integration & Processing**
-- 🔧 **Database Performance Tuning**
+- 🔄 **ETL mapping and data modeling**
+- 🏭 **Data warehouse loads**
+- ☁️ **AWS cloud services**
 
 </td>
 </tr>
 </table>
 
-<!-- Industry Expertise -->
 <div align="center">
 
-## 🏦 **INDUSTRY DOMAIN EXPERTISE**
+## 🏢 **INDUSTRY DOMAIN EXPERIENCE**
 
 <table>
 <thead>
 <tr>
-<th align="left">🏢 Industry Sector</th>
-<th align="center">📊 Analytics Focus</th>
-<th align="center">💡 Key Achievements</th>
+<th align="left">🏢 Domain</th>
+<th align="center">📊 Where I Worked</th>
+<th align="center">💡 Focus</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Investment Banking & Trading</strong></td>
-<td align="center"><em>Risk Analytics • Transaction Processing</em></td>
-<td align="center">🚀 12M+ daily transactions automated</td>
+<td><strong>Healthcare</strong></td>
+<td align="center"><em>Memorial Sloan Kettering</em></td>
+<td align="center">🏥 Secure data delivery on AWS</td>
 </tr>
 <tr>
-<td><strong>Retail Banking & Lending</strong></td>
-<td align="center"><em>Credit Risk • Customer Analytics</em></td>
-<td align="center">📈 18% forecast accuracy improvement</td>
+<td><strong>Finance</strong></td>
+<td align="center"><em>Capital One, Early Warning Services</em></td>
+<td align="center">📈 Monitoring and data pipelines</td>
 </tr>
 <tr>
-<td><strong>Healthcare & Insurance</strong></td>
-<td align="center"><em>Claims Analytics • Risk Stratification</em></td>
-<td align="center">🏥 35% data processing efficiency gain</td>
+<td><strong>Retail</strong></td>
+<td align="center"><em>Redwing Shoes</em></td>
+<td align="center">🧩 Data mapping and requirements</td>
 </tr>
 <tr>
-<td><strong>Hospital Operations</strong></td>
-<td align="center"><em>Operational Analytics • Billing Intelligence</em></td>
-<td align="center">⏱️ 12% reduction in process delays</td>
+<td><strong>Airline</strong></td>
+<td align="center"><em>Delta Airlines</em></td>
+<td align="center">🗂️ Data modeling and warehouse ETL</td>
 </tr>
 </tbody>
 </table>
 
 </div>
 
-<!-- Academic Excellence -->
 <div align="center">
 
-## 🎓 **EDUCATIONAL FOUNDATION**
+## 🎓 **EDUCATION**
 
 </div>
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
-### 🇺🇸 **SOUTH UNIVERSITY**
+### **WESTCLIFF UNIVERSITY**
+
+**Doctorate in Business Administration**  
+_Sep 2024_
+
+Research: third-party breach impact in Healthcare IoT. Supported DBA students with research methods and data analysis ([ROLE TITLE AND DATES]).
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### **SOUTH UNIVERSITY**
 
 **Master of Information Systems**  
 _Tampa, FL • Dec 2015_
 
-<img src="https://img.shields.io/badge/Advanced_Analytics-4CAF50?style=for-the-badge&labelColor=2C3E50"/>
-
-**📚 Specialized Coursework**
-
-- Information Technology Infrastructure
-- Project Management
-- Information Systems Fundamentals
-- Information Design and Usability
-
 </td>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 
-### 🇮🇳 **MUMBAI UNIVERSITY**
+### **MUMBAI UNIVERSITY**
 
-**Bachelor of Computer Science**  
-_Mumbai, India • May 2013_
-
-<img src="https://img.shields.io/badge/Technical_Foundation-2196F3?style=for-the-badge&labelColor=2C3E50"/>
-
-**📚 Core Foundation**
-
-- Data Warehousing and Mining
-- Advance Database Management Systems
-- Image Processing & Digital Signal
-- Engineering Mathematics
+**Bachelor of Engineering, Computer Engineering**  
+_India • May 2013_
 
 </td>
 </tr>
 </table>
 
-<!-- Skills Matrix -->
 <div align="center">
 
-## 💪 **COMPREHENSIVE SKILLS MATRIX**
+## 🔥 **FEATURED PROJECTS**
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="25%" valign="top">
+<!-- Add your real projects here. Example format: -->
 
-**📊 ANALYTICS & STATISTICS**
-- Data Cleaning & Wrangling
-- Statistical Analysis & Modeling
-- Hypothesis Testing & A/B Testing
-- Regression & Time Series Analysis
-- Forecasting & Predictive Analytics
-- Root Cause Analysis
-- Exploratory Data Analysis (EDA)
+- **[Project name]**: [one line on the business question, the data, and the tools, e.g. Power BI] ([link](https://github.com/[username]/[repo]))
+- **[Project name]**: [one line] ([link](https://github.com/[username]/[repo]))
+- **[Project name]**: [one line] ([link](https://github.com/[username]/[repo]))
 
-</td>
-<td width="25%" valign="top">
-
-**💻 PROGRAMMING & TOOLS**
-- SQL (MySQL, PostgreSQL, MS SQL)
-- Python (Pandas, NumPy, SciPy)
-- R (ggplot2, dplyr, tidyverse)
-- DAX & Advanced Excel
-- Git/GitHub Version Control
-- Jupyter Notebooks & IDEs
-
-</td>
-<td width="25%" valign="top">
-
-**🎨 VISUALIZATION & BI**
-- Tableau Advanced & Tableau Prep
-- Power BI & Power Query
-- Looker & QlikView
-- Excel Dashboards & Macros
-- Data Storytelling & Presentation
-- Executive Reporting
-
-</td>
-<td width="25%" valign="top">
-
-**🏗️ DATA ENGINEERING**
-- ETL/ELT Pipeline Design
-- Airflow & Workflow Automation
-- Cloud Platforms (AWS, Azure)
-- Data Warehousing (Snowflake, Redshift)
-- Apache Spark & Hadoop
-- Database Performance Tuning
-
-</td>
-</tr>
-</table>
-
-<!-- Professional Impact Chart -->
-<div align="center">
-
-## 📈 **8-YEAR CAREER IMPACT TRAJECTORY**
-
-<table align="center" width="90%">
-<tr>
-<th>Year</th><th>Role</th><th>Company</th><th>Key Achievement</th><th>Impact Metric</th>
-</tr>
-<tr>
-<td><strong>2024</strong></td><td>Data Analyst</td><td>JPMorgan Chase</td><td>Transaction Processing Engine</td><td>📊 12M+ daily transactions</td>
-</tr>
-<tr>
-<td><strong>2023</strong></td><td>Data Analyst</td><td>PNC Financial</td><td>Predictive Forecasting System</td><td>📈 18% accuracy improvement</td>
-</tr>
-<tr>
-<td><strong>2021</strong></td><td>Data Analyst</td><td>Humana</td><td>Healthcare Risk Modeling</td><td>🏥 35% efficiency gain</td>
-</tr>
-<tr>
-<td><strong>2018</strong></td><td>Data Analyst</td><td>Tenet Healthcare</td><td>Operations Optimization</td><td>⏱️ 8hr to 2hr processing</td>
-</tr>
-<tr>
-<td><strong>2014</strong></td><td>SQL Developer</td><td>Cybage Software</td><td>Database Performance Tuning</td><td>🚀 45% execution improvement</td>
-</tr>
-</table>
-
-</div>
-
-<!-- Footer -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a90e2,100:357abd&height=120&section=footer&animation=twinkling" />
 
-### 🤝 **READY TO TRANSFORM YOUR DATA INTO STRATEGIC ADVANTAGE**
+### 🤝 **LET'S TURN DATA INTO DECISIONS**
 
-<table align="center">
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/Status-Available_for_New_Opportunities-brightgreen?style=for-the-badge&labelColor=2C3E50" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Portfolio-Actively_Updated-blue?style=for-the-badge&labelColor=2C3E50" />
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Specialization-Financial_Services_Analytics-purple?style=for-the-badge&labelColor=2C3E50" />
-</td>
-</tr>
-</table>
-
-<br/>
-
-> **"In data we trust, in insights we excel, in results we deliver."**  
-> _— Senior Data Analyst • Financial Services Expert • Business Intelligence Leader —_
-
-<br/>
-
-**📈 Explore my active portfolio of financial analytics projects above! Each repository showcases real-world solutions for banking and financial services challenges. Ready to collaborate on your next data-driven initiative? 🚀**
-
-**🔗 Featured Projects**: 
-• [Banking Data Insights](https://github.com/sumitmadhav/financial-insights-in-banking-data-using-powerbi) 
-• [Financial Database Architecture](https://github.com/sumitmadhav/finances-database) 
-• [Customer Segmentation Analytics](https://github.com/sumitmadhav/data-analytics-customer-segmentation) 
-• [Advanced Excel Modeling](https://github.com/sumitmadhav/excel-portfolio-project)
+<img src="https://img.shields.io/badge/Status-Open_to_Data_Analyst_Roles-brightgreen?style=for-the-badge&labelColor=2C3E50" />
 
 </div>
