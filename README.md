@@ -12,7 +12,7 @@ Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
 ┌─[sumit@data-insights-lab]─[~/background]
 └──╼ $ ls -la
 drwxr-xr-x  6+ years working with data and enterprise systems
-drwxr-xr-x  4 domains: healthcare, finance, retail, airline
+drwxr-xr-x  4 domains: healthcare, finance, manufacturing, airline
 -rw-r--r--  Doctorate in Business Administration (DBA)
 -rw-r--r--  Research: business impact of third-party breaches in Healthcare IoT
 -rw-r--r--  Data modeling, ETL mapping, dashboards, requirements gathering
@@ -65,8 +65,8 @@ class DataAnalyst:
         "visualization": ["Tableau", "Power BI", "Excel", "Splunk"],
         "modeling":      ["Erwin", "Conceptual / Logical / Physical models"],
         "pipelines":     ["ETL mapping", "Kafka", "Spark", "Airflow"],
-        "domains":       ["Healthcare", "Finance", "Retail", "Airline"],
-        "research":      ["Risk assessment", "Statistical analysis (DBA)"],
+        "domains":       ["Healthcare", "Finance", "Manufacturing", "Airline"],
+        "research":      ["Risk assessment", "Qualitative analysis (DBA)"],
     }
 
     def transform_data(self):
@@ -98,7 +98,9 @@ WHERE  degree = 'DBA';
 */
 ```
 
-My doctoral work sharpened my skills in quantitative analysis and risk assessment, and I bring that rigor to business data problems.
+My doctoral work sharpened my skills in qualitative analysis and risk assessment, and I bring that rigor to business data problems.
+
+📄 [Read the research on ResearchGate](https://www.researchgate.net/publication/385048061_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS)
 
 </td>
 </tr>
@@ -145,46 +147,20 @@ My doctoral work sharpened my skills in quantitative analysis and risk assessmen
 
 ### 🏭 **SOFTWARE ENGINEER - CATERPILLAR**
 
-**`Consultadd Inc • Peoria, IL • Apr 2019 – Nov 2019`**
+**`Consultadd Inc • Peoria, IL • Jan 2018 – Nov 2019`**
 
 - **Databases**: Oracle, SQL Server, PL/SQL, DB2, Cassandra, MongoDB, HBase
 - **Big Data**: Hadoop, Hive, Spark, Presto, Kafka, Airflow pipelines and analytics
-- **APIs**: REST endpoints for database operations in Identity microservices
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 **SOFTWARE ENGINEER - EARLY WARNING SERVICES**
-
-**`Consultadd Inc • Scottsdale, AZ • Sep 2018 – Feb 2019`**
-
 - **Batch Data**: Spring Batch and Spring Boot jobs to retrieve and update data
-- **NoSQL + Streaming**: Cassandra, MongoDB, Spark, and Kafka
-- **Services**: REST services exchanging JSON between browsers and back ends
-
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 👟 **SYSTEM ANALYST - REDWING SHOES**
-
-**`Consultadd Inc • Redwing, MN • Feb 2018 – Jul 2018`**
-
-- **Data Mapping**: SQL and DB2 mapping templates between systems
-- **Ad Hoc Analysis**: Queries to answer business questions and resolve data issues
-- **Requirements**: Led stakeholder sessions and maintained traceability
-- **Testing**: Supported UAT and built test plans with QA
+- **APIs**: REST endpoints for database operations in Identity microservices
+- **Requirements & Testing**: Led stakeholder sessions, maintained traceability, supported UAT
 
 </td>
 <td width="50%" valign="top">
 
 ### ✈️ **DATA MODELER - DELTA AIRLINES**
 
-**`Nic Infotek • Atlanta, GA • Feb 2016 – Jul 2017`**
+**`Nic Infotek • Atlanta, GA • Apr 2016 – Jun 2017`**
 
 - **Data Models**: Conceptual, logical, and physical models in Erwin
 - **ETL Mapping**: Documented and validated data movement rules
@@ -280,13 +256,13 @@ My doctoral work sharpened my skills in quantitative analysis and risk assessmen
 </tr>
 <tr>
 <td><strong>Finance</strong></td>
-<td align="center"><em>Capital One, Early Warning Services</em></td>
+<td align="center"><em>Capital One</em></td>
 <td align="center">📈 Monitoring and data pipelines</td>
 </tr>
 <tr>
-<td><strong>Retail</strong></td>
-<td align="center"><em>Redwing Shoes</em></td>
-<td align="center">🧩 Data mapping and requirements</td>
+<td><strong>Manufacturing</strong></td>
+<td align="center"><em>Caterpillar</em></td>
+<td align="center">🏭 Databases and big data pipelines</td>
 </tr>
 <tr>
 <td><strong>Airline</strong></td>
