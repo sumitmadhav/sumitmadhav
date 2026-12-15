@@ -15,7 +15,7 @@ Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
 
 ┌─[sumit@data-insights-lab]─[~/background]
 └──╼ $ ls -la
-drwxr-xr-x  6+ years working with data and enterprise systems
+drwxr-xr-x  7+ years working with data and enterprise systems
 drwxr-xr-x  4 domains: healthcare, finance, manufacturing, airline
 -rw-r--r--  Doctorate in Business Administration (DBA)
 -rw-r--r--  Research: business impact of third-party breaches in Healthcare IoT
