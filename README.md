@@ -11,7 +11,7 @@
 ```bash
 ┌─[sumit@data-insights-lab]─[~/analytics]
 └──╼ $ whoami
-Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
+Data Analyst | DBA | 7+ Years | SQL • Tableau • Power BI • Excel
 
 ┌─[sumit@data-insights-lab]─[~/background]
 └──╼ $ ls -la
