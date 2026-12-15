@@ -11,7 +11,7 @@
 ```bash
 ┌─[sumit@data-insights-lab]─[~/analytics]
 └──╼ $ whoami
-Data Analyst | DBA | 7+ Years | SQL • Tableau • Power BI • Excel
+Data Analyst | DBA | 6+ Years | SQL • Tableau • Power BI • Excel
 
 ┌─[sumit@data-insights-lab]─[~/background]
 └──╼ $ ls -la
@@ -65,10 +65,10 @@ Turning complex data into clear insights that support business decisions 📊
 ```python
 class DataAnalyst:
     expertise = {
-        "query":         ["SQL", "PL/SQL", "Oracle", "MS SQL Server", "DB2"],
+        "query":         ["SQL", "Oracle", "MongoDB"],
         "visualization": ["Tableau", "Power BI", "Excel", "Splunk"],
         "modeling":      ["Erwin", "Conceptual / Logical / Physical models"],
-        "pipelines":     ["ETL mapping", "Kafka", "Spark", "Airflow"],
+        "pipelines":     ["ETL mapping", "Kafka", "Spark", "Hadoop", "Airflow"],
         "domains":       ["Healthcare", "Finance", "Manufacturing", "Airline"],
         "research":      ["Risk assessment", "Qualitative analysis (DBA)"],
     }
@@ -117,10 +117,11 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 **`Consultadd Inc • New York, NY • Feb 2022 – May 2023`**
 
-- **Data Delivery**: Built REST APIs that moved healthcare application data between systems
-- **Cloud Storage**: Stored and served data on AWS (S3, Lambda, EC2)
-- **Data Security**: Protected sensitive healthcare data with IAM roles and permissions
-- **UI**: React.js interfaces that presented data to end users
+- **Remote Monitoring**: Built a COVID-response remote patient monitoring system with Node.js REST APIs collecting IoT device data, handling 40,000+ readings daily for 600+ patients in MongoDB
+- **Dashboards**: Responsive React.js dashboards for clinicians to track vitals and alerts in near real time
+- **Integrations**: 4 third-party services and APIs (SMS and email alerts) automating data flow and patient alerts
+- **Cloud**: Hosted on AWS (S3, Lambda, EC2) for 150+ clinical users with 99.9% uptime
+- **Data Security**: Least-privilege AWS IAM roles and policies across 10+ services, following HIPAA-aligned practices
 
 </td>
 <td width="50%" valign="top">
@@ -129,10 +130,11 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 **`Consultadd Inc • Plano, TX • Jan 2020 – Oct 2021`**
 
-- **Monitoring**: Real-time Splunk queries, dashboards, and PagerDuty alerts
-- **Pipelines**: Kafka-to-Oracle/NoSQL pipeline converting JSON to pipe-delimited data
-- **Streaming**: RabbitMQ-to-Kafka streams between microservices
-- **Automation**: CI/CD pipelines that loaded JSON files to S3
+- **Monitoring**: Real-time Splunk queries and dashboards to track application traffic and surface production issues
+- **Alerting**: Splunk alerts integrated with PagerDuty for immediate anomaly notification
+- **API Security**: RBAC and ABAC authorization and authentication for 40k+ API calls
+- **Testing**: Mocha test cases for Node.js backends
+- **Production Support**: Coordinated with the offshore team on critical issues and handled AWS EC2 deployments with Route 53 traffic routing
 
 </td>
 </tr>
@@ -146,10 +148,9 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 **`Consultadd Inc • Peoria, IL • Jan 2018 – Nov 2019`**
 
-- **Databases**: Oracle, SQL Server, PL/SQL, DB2, Cassandra, MongoDB, HBase
-- **Big Data**: Hadoop, Hive, Spark, Presto, Kafka, Airflow pipelines and analytics
-- **Batch Data**: Spring Batch and Spring Boot jobs to retrieve and update data
-- **APIs**: REST endpoints for database operations in Identity microservices
+- **IoT Microservices**: Java Spring Boot microservices ingesting telemetry from 50,000+ machines worldwide, processing 5M+ records daily for reporting and analytics
+- **APIs & Batch**: REST endpoints for database operations in Identity microservices, plus Spring Batch jobs reading and updating multiple databases with SQL
+- **Big Data**: Hadoop and Airflow pipelines for streaming and batch machine data
 - **Requirements & Testing**: Led stakeholder sessions, maintained traceability, supported UAT
 
 </td>
@@ -159,10 +160,10 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 **`Nic Infotek • Atlanta, GA • Apr 2016 – Jun 2017`**
 
-- **Data Models**: Conceptual, logical, and physical models in Erwin
-- **ETL Mapping**: Documented and validated data movement rules
-- **Warehouse Loads**: Initial and incremental load mappings for the enterprise data warehouse
-- **Reporting**: Matched reporting requirements to source data
+- **Requirements**: Mapped reporting needs from 6+ business teams to 12+ source systems
+- **Data Models**: Conceptual, logical, and physical models in Erwin covering 80+ tables
+- **ETL Mapping**: Documented and validated data movement rules for 25+ source-to-target loads
+- **Warehouse Loads**: 20+ initial and incremental load mappings for the enterprise data warehouse
 
 </td>
 </tr>
@@ -183,13 +184,12 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 <p align="center">
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 </p>
 
 **CORE CAPABILITIES**
 
-- 🔍 **Complex queries and PL/SQL**
+- 🔍 **Complex SQL queries**
 - 🧩 **Data mapping and validation**
 - 🗄️ **Relational and NoSQL databases**
 
@@ -249,17 +249,17 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 <tr>
 <td><strong>Healthcare</strong></td>
 <td align="center"><em>Memorial Sloan Kettering</em></td>
-<td align="center">🏥 Secure data delivery on AWS</td>
+<td align="center">🏥 Remote patient monitoring on AWS</td>
 </tr>
 <tr>
 <td><strong>Finance</strong></td>
 <td align="center"><em>Capital One</em></td>
-<td align="center">📈 Monitoring and data pipelines</td>
+<td align="center">📈 Monitoring, alerting and API security</td>
 </tr>
 <tr>
 <td><strong>Manufacturing</strong></td>
 <td align="center"><em>Caterpillar</em></td>
-<td align="center">🏭 Databases and big data pipelines</td>
+<td align="center">🏭 IoT data microservices and big data pipelines</td>
 </tr>
 <tr>
 <td><strong>Airline</strong></td>
