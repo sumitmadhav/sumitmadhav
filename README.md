@@ -115,7 +115,7 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 ### 🏥 **SOFTWARE ENGINEER - MEMORIAL SLOAN KETTERING**
 
-**`Consultadd Inc • New York, NY • Feb 2022 – May 2023`**
+**`New York, NY • Feb 2022 – May 2023`**
 
 - **Remote Monitoring**: Built a COVID-response remote patient monitoring system with Node.js REST APIs collecting IoT device data, handling 40,000+ readings daily for 600+ patients in MongoDB
 - **Dashboards**: Responsive React.js dashboards for clinicians to track vitals and alerts in near real time
@@ -128,7 +128,7 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 ### 🏦 **SOFTWARE ENGINEER - CAPITAL ONE**
 
-**`Consultadd Inc • Plano, TX • Jan 2020 – Oct 2021`**
+**`Plano, TX • Jan 2020 – Oct 2021`**
 
 - **Monitoring**: Real-time Splunk queries and dashboards to track application traffic and surface production issues
 - **Alerting**: Splunk alerts integrated with PagerDuty for immediate anomaly notification
@@ -146,7 +146,7 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 ### 🏭 **SOFTWARE ENGINEER - CATERPILLAR**
 
-**`Consultadd Inc • Peoria, IL • Jan 2018 – Nov 2019`**
+**`Peoria, IL • Jan 2018 – Nov 2019`**
 
 - **IoT Microservices**: Java Spring Boot microservices ingesting telemetry from 50,000+ machines worldwide, processing 5M+ records daily for reporting and analytics
 - **APIs & Batch**: REST endpoints for database operations in Identity microservices, plus Spring Batch jobs reading and updating multiple databases with SQL
@@ -158,7 +158,7 @@ My doctoral work sharpened my skills in qualitative analysis and risk assessment
 
 ### ✈️ **DATA MODELER - DELTA AIRLINES**
 
-**`Nic Infotek • Atlanta, GA • Apr 2016 – Jun 2017`**
+**`Atlanta, GA • Apr 2016 – Jun 2017`**
 
 - **Requirements**: Mapped reporting needs from 6+ business teams to 12+ source systems
 - **Data Models**: Conceptual, logical, and physical models in Erwin covering 80+ tables
