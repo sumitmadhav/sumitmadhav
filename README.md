@@ -4,6 +4,10 @@
 
 <br/>
 
+<table align="center">
+<tr>
+<td>
+
 ```bash
 ┌─[sumit@data-insights-lab]─[~/analytics]
 └──╼ $ whoami
@@ -21,6 +25,10 @@ drwxr-xr-x  4 domains: healthcare, finance, manufacturing, airline
 └──╼ $ cat vision.txt
 Turning complex data into clear insights that support business decisions 📊
 ```
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -52,10 +60,6 @@ Turning complex data into clear insights that support business decisions 📊
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
 ### 📊 **ANALYTICS EXPERTISE**
 
 ```python
@@ -78,9 +82,6 @@ class DataAnalyst:
                 .explain_to_stakeholders())
 ```
 
-</td>
-<td width="50%" valign="top">
-
 ### 🔬 **DOCTORAL RESEARCH**
 
 ```sql
@@ -101,10 +102,6 @@ WHERE  degree = 'DBA';
 My doctoral work sharpened my skills in qualitative analysis and risk assessment, and I bring that rigor to business data problems.
 
 📄 [Read the research on ResearchGate](https://www.researchgate.net/publication/385048061_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS)
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
